@@ -50,6 +50,7 @@ export default function ShoeCarousel() {
 
   return (
     <div
+      data-lenis-prevent
       className="relative w-full h-screen flex flex-col overflow-hidden select-none"
       style={{ backgroundColor: '#f5efe6' }}
     >
