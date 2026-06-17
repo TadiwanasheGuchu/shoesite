@@ -4,15 +4,14 @@ import { useState, useEffect, useCallback, useRef } from 'react'
 import Image from 'next/image'
 
 const shoes = [
-  { src: '/shoes/landing-1.png', name: 'Nike Air Zoom', price: '$150' },
-  { src: '/shoes/landing-2.png', name: 'Nike Free Run', price: '$120' },
-  { src: '/shoes/landing-3.png', name: 'Nike Flyknit Racer', price: '$160' },
-  { src: '/shoes/air-jordan-retro.png', name: 'Air Jordan 1 Retro', price: '$170' },
-  { src: '/shoes/air-jordan-high.png', name: 'Air Jordan 1 High', price: '$180' },
-  { src: '/shoes/lime-volt-runner.png', name: 'Lime Volt Runner', price: '$145' },
-  { src: '/shoes/retro-blue.png', name: 'Air Pegasus 83 Vintage', price: '$145' },
-  { src: '/shoes/zoom-fly-5.png', name: 'Nike Zoom Fly 5', price: '$160' },
-  { src: '/shoes/nike-running.png', name: 'Nike Air Running', price: '$135' },
+  { src: '/shoes/nike-air-max.png', name: 'Nike Air Max', price: '$150' },
+  { src: '/shoes/nike-zoom-wildhorse.png', name: 'Nike Zoom Wildhorse', price: '$130' },
+  { src: '/shoes/nike-hyperdunk.png', name: 'Nike Hyperdunk 2016', price: '$160' },
+  { src: '/shoes/nike-kobe-ad.png', name: 'Nike Kobe A.D.', price: '$160' },
+  { src: '/shoes/air-jordan-7.png', name: 'Air Jordan 7 Retro', price: '$200' },
+  { src: '/shoes/air-jordan-1-offwhite.png', name: 'Air Jordan 1 × Off-White', price: '$190' },
+  { src: '/shoes/nike-free-5.png', name: 'Nike Free 5.0', price: '$110' },
+  { src: '/shoes/nike-lunar.png', name: 'Nike Lunar', price: '$120' },
 ]
 
 // Per-step absolute x offset, scale, and opacity — index = distance from center
